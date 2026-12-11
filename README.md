@@ -53,7 +53,7 @@ I had preconnected the USB connectors to the startech adaptor before screwing it
 
 installed in the tower:
 
-![](./img/assembled.JPEG)
+![](./img/installed.JPEG)
 
 I realized at this point that my side bay holes were not to spec. However I did manage to get one hole lined up and that was enough to secure it I think. I have since modified the file to have the correct spacing
 
