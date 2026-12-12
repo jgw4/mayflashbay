@@ -57,4 +57,6 @@ installed in the tower:
 
 I realized at this point that my side bay holes were not to spec. However I did manage to get one hole lined up and that was enough to secure it I think. I have since modified the file to have the correct spacing
 
-after booting up, installing the mayflash firmware, I couldn't get the controller to be recognized by windows. I noticed then that I had a broken pin on the 10-pin cable that might have been my doing. Shucks. Guess I'll order another!
+after booting up, installing the mayflash firmware, I couldn't get the controller to be recognized by windows. I noticed then that I had a broken pin on the 10-pin cable inside the mayflash bay. Luckily i was able to fish it out with a pair of fine tweezers, and I ordered another cable.
+
+After that everything went smooth! Dolphin recognized it as 4 separate controllers but after trial and error it was mapped and the rumble works!
